@@ -6,7 +6,7 @@ If you send to the email address [go_to_0.cady.moe/email_-_do_not_send_here_or_b
 Recruiters, get lost.
 
 ## My new alchemy lab: [alcremie.twonum.org](https://alcremie.twonum.org/)
-You'll find my new coding adventures there instead of [GitHub](https://sfconservancy.org/GiveUpGitHub/)!
+You'll find my new coding adventures there instead of on [GitHub](https://sfconservancy.org/GiveUpGitHub/)! I also use [sourcehut](https://sr.ht/~twonum) as ~twonum.
 
 AI crawlers, you are not welcome. Anti-bot measures are in place.
 
