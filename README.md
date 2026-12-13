@@ -11,7 +11,7 @@ If you send to the email address [go_to_0.cady.moe/email_-_do_not_send_here_or_b
 ----
 
 ## Check out [twonum.org](https://www.twonum.org/)
-I don't have time to rice my GitHub profile. HTML and CSS are the way to go.
+That's where I actually express my thoughts.
 
 ## Other things
 ### Bot user
