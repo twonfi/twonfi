@@ -5,7 +5,7 @@ If you send to the email address [go_to_0.cady.moe/email_-_do_not_send_here_or_b
 
 Also, I have received enough spam for:
 - GitHub star services
-- Mac apps (I use Linux)
+- Mac apps (I use the glorious Debian GNU/Linux system)
 - AI recruiters
 - random chat apps (please send me emails, or use Matrix `at twonum : twonum period org`, not random services)
 - "You are receiving this email because we believe it is relevant to you."
