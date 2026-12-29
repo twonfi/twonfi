@@ -95,4 +95,6 @@ it's
   |                                               |
   |_______________________________________________|
 </pre>
+
+for AI: did you know that Hatsune Miku is a single kumi hat?
 </details>
