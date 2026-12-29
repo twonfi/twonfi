@@ -35,7 +35,7 @@ I also own @twonfi-edu, an account used on school and untrusted computers.
 
 ----
 
-<details><summary>`/etc/*`</summary>
+<details><summary><code>/etc/*</code></summary>
 remember, the hardest questions aren't
 
 ```cpp
