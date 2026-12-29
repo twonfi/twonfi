@@ -1,8 +1,7 @@
 ```javascript
----------------------
-|      Cadence      |
----------------------___________________________________________
-    |                                                           |
+ ------------
+|   Cadence   |_________________________________________________
+ -----------                                                    |
     |  ^          *        ^       *          ^        *        |
     |       *      /* A quiet rhythm            */           ^  |
     | ^            /* in a loud world of chaos. */    *         |
@@ -25,13 +24,25 @@ You'll find my new coding adventures there instead of on [GitHub](https://sfcons
 
 Please use a browser other than Google Chrome to access alcremie, such as Firefox, LibreWolf, and ungoogled-chromium. (Other Chromium-based browsers and Chromium itself are still allowed.)
 
-AI crawlers, you are not welcome. Anti-bot measures are in place.
-
 ## Check out [twonum.org](https://www.twonum.org/)
-That's where I actually express my thoughts.
+I have a cool personal website which you can visit!
 
 ## Other things
 ### Bot user
 I own the user @twonfi-bot. This has some permissions over a private repository in my control.
 
 I also own @twonfi-edu, an account used on school and untrusted computers.
+
+----
+
+<pre>
+                                       -----------------------------------------------------------------------------------------------------------------------------------------
+                                       |> Yes                                                                                                                                  |
+                                       | I literally entered the great crater of Paldea and SAVED THE REGION OF PALDEA, so I know I can find the hidden treasure of Area Zero! |
+ ------------                          -----------------------------------------------------------------------------------------------------------------------------------------
+|    Rika    |____________________________________
+ ------------                                     |
+  |  Do you like Rika, Rika?                      |
+  |                                               |
+  |_______________________________________________|
+</pre>
