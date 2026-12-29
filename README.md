@@ -1,11 +1,17 @@
 # Cadence's GitHub
+```text
+  ^          *        ^       *          ^        *
+       *      A silent rhythm                           *     
+ *            in a loud world of chaos.          *            
+    ^     *         ^        *        ^       *       ^
+```
 
 ## Please see https://0.cady.moe/email for my email
 If you send to the email address [go_to_0.cady.moe/email_-_do_not_send_here_or_blocked@h.dblfloat.com](mailto:go_to_0.cady.moe/email_-_do_not_send_here_or_blocked@h.dblfloat.com), you will (obviously) get blocked.
 
 Also, I have received enough spam for:
 - GitHub star services
-- Mac apps (I use the glorious Debian GNU/Linux system)
+- Mac apps (I use...ahem—the Debian GNU/Linux system)
 - AI recruiters
 - random chat apps (please send me emails, or use Matrix `at twonum : twonum period org`, not random services)
 - "You are receiving this email because we believe it is relevant to you."
