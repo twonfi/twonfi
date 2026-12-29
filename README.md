@@ -12,7 +12,7 @@
 ## Please see https://0.cady.moe/email for my email
 If you send to the email address [go_to_0.cady.moe/email_-_do_not_send_here_or_blocked@h.dblfloat.com](mailto:go_to_0.cady.moe/email_-_do_not_send_here_or_blocked@h.dblfloat.com), you will (obviously) get blocked.
 
-Also, I have received enough spam for:
+Things I have received (yes, I do check that inbox):
 - GitHub star services
 - Mac apps (I use...ahem—the Debian GNU/Linux system)
 - AI recruiters
@@ -35,14 +35,62 @@ I also own @twonfi-edu, an account used on school and untrusted computers.
 
 ----
 
+remember, the hardest questions aren't
+
+```cpp
+/*
+ * Write this in O(1) time complexity.
+ */
+
+int collatz_steps(int n) {
+    int steps{0};
+
+    while (n != 1) {
+        if (n % 2) {
+            n = 3 * n + 1;
+        } else {
+            n /= 2;
+        }
+
+        ++steps;
+    }
+
+    return steps;
+}
+```
+
+or even
+
 <pre>
-                                       -----------------------------------------------------------------------------------------------------------------------------------------
-                                       |> Yes                                                                                                                                  |
-                                       | I literally entered the great crater of Paldea and SAVED THE REGION OF PALDEA, so I know I can find the hidden treasure of Area Zero! |
- ------------                          -----------------------------------------------------------------------------------------------------------------------------------------
+┌────────────────────┤ [!] Configure the network ├────────────────────┐
+│                                                                     │
+│ Please enter the hostname for this system.                          │
+│                                                                     │
+│ The hostname is a single word that identifies your system to the    │
+│ network. If you don't know what your hostname should be, consult    │
+│ your network administrator. If you are setting up your own home     │
+│ network, you can make something up here.                            │
+│                                                                     │
+│ Hostname:                                                           │
+│                                                                     │
+| ▂_________________________________________________________________  │
+│                                                                     │
+│        &lt;Go Back>                                      &lt;Continue>    │
+│                                                                     │
+└─────────────────────────────────────────────────────────────────────┘
+ 
+</pre>
+
+it's
+
+<pre>
+                                                 -------
+                                                |> Yes |
+                                                 | No  |
+ ------------                                    -------
 |    Rika    |____________________________________
  ------------                                     |
-  |  Do you like Rika, Rika?                      |
+  |  Do you like Pokémon, Cadence?                |
   |                                               |
   |_______________________________________________|
 </pre>
