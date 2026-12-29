@@ -1,9 +1,13 @@
-# Cadence's GitHub
 ```text
-  ^          *        ^       *          ^        *
-       *      A silent rhythm                           *     
- *            in a loud world of chaos.          *            
-    ^     *         ^        *        ^       *       ^
+------------------
+|     Cadence    |
+------------------_______________________________________________
+    |                                                           |
+    |  ^          *        ^       *          ^        *        |
+    |       *      A silent rhythm                           *  |
+    | *            in a loud world of chaos.          *         |
+    |    ^     *         ^        *        ^       *       ^    |
+    |___________________________________________________________|
 ```
 
 ## Please see https://0.cady.moe/email for my email
