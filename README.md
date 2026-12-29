@@ -8,6 +8,8 @@ Recruiters, get lost.
 ## My new alchemy lab: [alcremie.twonum.org](https://alcremie.twonum.org/)
 You'll find my new coding adventures there instead of on [GitHub](https://sfconservancy.org/GiveUpGitHub/)! I also use [sourcehut](https://sr.ht/~twonum) as ~twonum.
 
+Please use a browser other than Google Chrome to access alcremie, such as Firefox, LibreWolf, and ungoogled-chromium. (Other Chromium-based browsers and Chromium itself are still allowed.)
+
 AI crawlers, you are not welcome. Anti-bot measures are in place.
 
 ## Check out [twonum.org](https://www.twonum.org/)
